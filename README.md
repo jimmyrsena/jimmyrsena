@@ -1,67 +1,55 @@
-<!-- Título -->
-<h1 align="center">Olá Mundo</h1>
+<!-- Banner Superior Animado (Onda Cyber/AI) -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=210&section=header&text=JIMMY%20RICHARD%20DE%20SENA%20VEIGA&fontSize=32&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%20INTERFACE%20%E2%80%A2%20SISTEMAS%20%E2%80%A2%20INFRAESTRUTURA%20%E2%80%A2%20GOVERNAN%C3%87A&descAlignY=60&descSize=15" width="100%" alt="Banner Jimmy Veiga" />
+</div>
 
-<!-- Apresentação -->
-<p align="center">
-  Olá 👋, eu sou Jimmy Veiga! Um apaixonado estudante de Desenvolvimento de Sistemas do Brasil.
-</p>
+<!-- Efeito de Digitação Dinâmica (Apresentação por IA) -->
+<div align="center">
+  <a href="https://github.com/jimmyrsena">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&multiline=true&width=800&height=78&lines=%5BSYSTEM_INIT%5D+Ol%C3%A1!+Apresentando+o+perfil+de+Jimmy+Veiga...;Suporte+N3+%7C+Gest%C3%A3o+%26+Governan%C3%A7a+de+TI+%7C+Sistemas+%26+IA" alt="Typing SVG" />
+  </a>
+</div>
 
-<p align="center">
-  🌱 Tenho formação em Administração de Empresas e Análise de Sistemas, com pós-graduação em Gestão de TI e Perícia Forense Computacional.
-  <br>
-  🔭 Estou em busca de desafios. Meu sonho é trabalhar com IA e Desenvolvimento de Sistemas.
-</p>
+<br>
 
-<details>
-  <summary>👨‍💻 Mais sobre mim</summary>
-  <p>
-    💬 Tenho 46 anos e atualmente moro no Brasil. Tenho experiência com JavaScript, PHP, SQL e agora estou aprendendo Python, Análise de Dados, Visualização de Dados e Machine Learning. Também aprendi análise forense computacional, o que me ajudou a desenvolver habilidades importantes como criatividade, comunicação, marketing, capacidade analítica e gestão computacional.
-    <br>
-    ⚡ Gosto de ler, seja um bom livro, mangá ou quadrinhos, além de assistir filmes e jogar! Acredito que nossos interesses pessoais contribuem para uma percepção mais refinada das coisas e resolução de problemas. \o/
-  </p>
-</details>
+<!-- Badges de Conexão -->
+<div align="center">
+  <a href="https://www.linkedin.com/in/jimmy-richard-de-sena-veiga-430b16228/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>&nbsp;
+  <a href="https://github.com/jimmyrsena" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=38BDF8" alt="GitHub">
+  </a>&nbsp;
+  <a href="https://buscatextual.cnpq.br/buscatextual/busca.do?metodo=apresentar" target="_blank">
+    <img src="https://img.shields.io/badge/CNPq%20Lattes-1E3A8A?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Lattes">
+  </a>&nbsp;
+  <a href="https://www.instagram.com/veigajimmy/" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E1306C?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+  </a>&nbsp;
+  <a href="mailto:jimmy.sena@gmail.com">
+    <img src="https://img.shields.io/badge/E--mail-0284C7?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail">
+  </a>
+</div>
 
-<!-- Links -->
-<p align="center">
-  <a href="https://www.instagram.com/veigajimmy/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
-  <a href="https://www.linkedin.com/in/jimmy-richard-de-sena-veiga-430b16228/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-</p>
+<br>
 
-<!-- GIF -->
-<p align="center">
-  <img src="https://i.gifer.com/75lD.gif" height="150" alt="GIF">
-</p>
-
-<!-- Portfolio -->
-## Portfólio:
-- Em construção
+<!-- Animação Central de IA -->
+<div align="center">
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaG5wZ3J2dW1uN2F4cG5zZ3B1c2J6bXF2N3J5eG50d3J2eW55eCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/3oKIPEqDGUULpEU0aQ/giphy.gif" width="420" style="border-radius: 10px;" alt="AI Neural Network Animation" />
+</div>
 
 ---
 
-## 🔥 Habilidades
-<!-- Habilidades: Linguagens de Programação -->
-<h3>Linguagens de Programação</h3>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg" alt="JavaScript" height="30" width="40">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML" height="30" width="40">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS" height="30" width="40">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" height="30" width="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C" height="30" width="40">
-</p>
+### 🤖 `AI_ANALYSIS :: RESUMO EXECUTIVO`
 
-<!-- Habilidades: Ferramentas e Frameworks -->
-<h3>Ferramentas e Frameworks</h3>
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VSCode" height="30" width="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" alt="Jupyter" height="30" width="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" height="30" width="40">
-</p>
-
-<!-- Habilidades: Bibliotecas -->
-<h3>Bibliotecas</h3>
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" alt="Numpy" height="30" width="40">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="Pandas" height="30" width="40">
-  <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="Seaborn" height="40" width="40">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="Scikit-learn" height="40" width="40">
-</p>
+```yaml
+Operador: Jimmy Richard de Sena Veiga
+Localização: Belém, Pará — Brasil
+Contato: (91) 98159-9659 | jimmy.sena@gmail.com
+Experiência: "+15 anos em Suporte N3, Infraestrutura, Governança e Sistemas"
+Especialidades:
+  - Sistemas & Automação: Web apps internos, gestão de ativos/licenças e automação de PDFs
+  - Dados & IA: Python, Análise de Dados, Machine Learning e soluções inteligentes
+  - Infraestrutura & Redes: Windows Server, Active Directory, Microsoft 365, TCP/IP, DNS e DHCP
+  - Governança, Segurança & Forense: ITIL, Scrum, contratações de TI (DOD/ETP/TR), LGPD e Perícia Digital
+Status: "Construindo soluções inteligentes, seguras e escaláveis"
