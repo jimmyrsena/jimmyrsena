@@ -46,7 +46,7 @@
 Operador: Jimmy Richard de Sena Veiga
 Localização: Belém, Pará — Brasil
 Contato: (91) 98159-9659 | jimmy.sena@gmail.com
-Experiência: "+15 anos em Suporte N3, Infraestrutura, Governança e Sistemas"
+Experiência: "+15 anos em pesquisa em tecnologia, Infraestrutura, Governança e Sistemas"
 Especialidades:
   - Sistemas & Automação: Web apps internos, gestão de ativos/licenças e automação de PDFs
   - Dados & IA: Python, Análise de Dados, Machine Learning e soluções inteligentes
